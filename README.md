@@ -32,8 +32,9 @@ Welcome to my academic portfolio! A little space where I share my creativity, kn
 
 ## 📜 Certificates & Achievements
 
-Currently building my experiences and working towards 
+- Currently building my experiences and working towards 
 future academic and personal achievements.
+
 ---
 
 🌸 Every small step is a step towards a better version of myself.
