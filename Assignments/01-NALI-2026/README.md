@@ -2,7 +2,9 @@
 
 📅 Date: 10 November 2026 until 23 November 2026
 
-[📖 View Assignment & Reflection](./Assignments/01-NALI-2026/README.md)
+## 📄 Assignment Outcome
+
+[View Assignment PDF](./ASSIGNMENT%201%20AI%20VIDEO%20ON%20VISIT%20TO%20NALI%202026.pdf)
 
 ## 📌 Overview
 - This assignment focuses on creating an AI video related to the visit to NALI 2026.
