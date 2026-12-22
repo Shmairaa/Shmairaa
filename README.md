@@ -37,4 +37,4 @@ future academic and personal achievements.
 
 ---
 
-🌸 Every small step is a step towards a better version of myself.
+🌸 Driven by passion, inspired by dreams, and committed to growth.
