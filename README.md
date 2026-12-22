@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hello <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">, I'm Nur Syafiqah Humaira Khairul Anuar!
 
-<!--
-**Shmairaa/Shmairaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 UTM Student | Creative Design Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my academic portfolio! A little space where I share my creativity, knowledge, and learning journey.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌷 About Me
+
+- 🎓 Studying at Universiti Teknologi Malaysia (UTM)
+- 🎨 Passionate about creative and graphic design
+- 💻 Interested in technology and digital creativity
+- 🌱 Always eager to learn and improve myself
+- ✨ Turning creative ideas into meaningful designs
+
+## 💡 Skills
+
+- Canva Design
+- Poster Design
+- Creative Thinking
+- Visual Communication
+- Teamwork
+- Time Management
+
+## 📚 Academic Projects
+
+- Technology and Information Systems
+
+## 🏆 Achievements & Activities
+
+- University Activities
+- Academic Projects
+
+---
+
+🌸 Every small step is a step towards a better version of myself.
