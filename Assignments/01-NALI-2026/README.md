@@ -5,10 +5,10 @@
 ## 📄 Assignment Outcome
 
 [View Assignment PDF](./ASSIGNMENT%201%20AI%20VIDEO%20ON%20VISIT%20TO%20NALI%202026.pdf)
-https://drive.google.com/file/d/1LhnU2eBgFKo6ODRkEp9uGV0RaqLpHeMN/view?usp=drivesdk
 
 ## 📌 Overview
 - This assignment focuses on creating an AI video related to the visit to NALI 2026.
+- https://drive.google.com/file/d/1LhnU2eBgFKo6ODRkEp9uGV0RaqLpHeMN/view?usp=drivesdk
 
 ## 🧠 Knowledge Gained
 - Through the NALI 2026 visit, I learned how AI and technology can improve education and make learning more interactive. I explored several innovations, including MindfulPlay AI, a smart teleprompter, AI-enhanced SDLC learning, gamification, and digital hydrographic learning.
