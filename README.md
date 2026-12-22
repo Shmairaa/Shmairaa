@@ -30,15 +30,4 @@ Welcome to my academic portfolio! A little space where I share my creativity, kn
 - Currently building my experiences and working towards 
 future academic and personal achievements.
 
-## 📂 Academic Assignments
-
-### 🌐 Assignment 1 — Visit to NALI 2026
-
-📅 **Duration:** 10–23 November 2026
-
-Exploring AI, innovative technologies, and creative learning approaches in education.
-
-🔗 [View Assignment 1 : VISIT TO NALI 2026](https://github.com/Shmairaa/Shmairaa/tree/main/Assignments/01-NALI-2026)
----
-
 🌸 Driven by passion, inspired by dreams, and committed to growth.
